@@ -58,13 +58,6 @@
 
 ---
 
-### 🚀 Personal Projects Portfolio
-
-> 💡 *Interested in checking out my personal and standalone development projects?*  
-> Check out my primary development account: **[Your-Other-GitHub-Username](https://github.com/harshita-builds)**
-
----
-
 ### 📫 Connect & Collaborate
 
 - 💼 **LinkedIn:** [linkedin.com/in/your-profile](https://www.linkedin.com/in/harshita-bhardwaj-37848a419)
