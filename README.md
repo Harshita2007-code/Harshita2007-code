@@ -7,8 +7,9 @@
   ---
 
   🎓 **2nd Year B.Tech Student in Computer Science & Engineering (Data Science)** at [ABES Engineering College](https://www.abes.ac.in/)  
-  💡 Passionate about **Data Science**, **Software Engineering**, and **Problem Solving**  
-  🔍 Currently seeking **Internship Opportunities** in Software Engineering, Data Analytics, and Web Development  
+  💡 **Focus:** Building responsive web applications and mastering Data Structures & Algorithms.
+  🌱 **Currently Learning:** Advanced C++ DSA patterns and modern web development workflows.
+  📫 **How to reach me:** Connect with me on [LinkedIn](https://www.linkedin.com/in/harshita-bhardwaj-37848a419).
 
 </div>
 
@@ -58,10 +59,42 @@
 
 ---
 
-### 📫 Connect & Collaborate
+## 📌 Featured Projects
 
-- 💼 **LinkedIn:** [linkedin.com/in/your-profile](https://www.linkedin.com/in/harshita-bhardwaj-37848a419)
-- 📧 **Email:** [your.email@example.com](mailto:harshitabhardwaj010207@gmail.com)
+### 🏥 [Dr.-sharma-clinic](https://github.com/Harshita2007-code/Dr.-sharma-clinic)
+> An interactive healthcare web portal designed for patient appointment bookings, doctor profiles, and service showcases (e.g., ECG diagnostics).  
+> **Tech:** HTML5, CSS3, JavaScript
+
+### 📚 [Project (MyLibrary)](https://github.com/Harshita2007-code/Project)
+> A multi-genre digital library interface featuring organized book categories, user authentication screens, reading aid tools, and saved collections.  
+> **Tech:** HTML5, CSS3
+
+### ⚡ [abtalks-redesign](https://github.com/Harshita2007-code/abtalks-redesign)
+> A mobile-first, gamified platform redesign of the ABTalks 60-Day Coding Sprint aimed at boosting student retention with leaderboards and interactive contribution maps.  
+> **Tech:** JavaScript, HTML, CSS
+
+---
+
+## 📊 GitHub Analytics
+
+<p align="center">
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=Harshita2007-code&show_icons=true&theme=tokyonight&hide_border=true" alt="Harshita's GitHub Stats" />
+  &nbsp;
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Harshita2007-code&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+</p>
+
+---
+
+## 📫 Let's Connect!
+
+<p align="left">
+  <a href="https://github.com/Harshita2007-code">
+    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://www.linkedin.com/in/harshita-bhardwaj-37848a419">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+</p>
 
 ---
 > *Thank you for visiting my profile! Always open to networking, open-source collaborations, and tech discussions.* 🚀
