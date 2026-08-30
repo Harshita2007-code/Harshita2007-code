@@ -78,9 +78,15 @@
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=Harshita2007-code&show_icons=true&theme=tokyonight&hide_border=true" alt="Harshita's GitHub Stats" />
+  <img height="180" src="https://github-readme-stats-fast.vercel.app/api?username=Harshita2007-code&show_icons=true&theme=tokyonight&hide_border=true" alt="Harshita's GitHub Stats" />
   &nbsp;
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Harshita2007-code&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <img height="180" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Harshita2007-code&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+</p>
+<p align="center">
+  <img height="180" src="https://github-readme-streak-stats.herokuapp.com/?user=Harshita2007-code&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</p>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:61DAFB,100:0077B5&height=120&section=header&text=Harshita's%20GitHub%20Workspace&fontSize=24&animation=fadeIn" />
 </p>
 
 ---
